@@ -1,4 +1,4 @@
-# Save the Burnt Rice — Buffer, Bread, Fluff
+# Save the Burnt Rice — Vent, Buffer, Damp Towel
 
 [![make.fun](https://make.fun/badge/u-kiencx-save-the-burnt-rice-a-three-step-kitchen-425b32ea.svg)](https://make.fun/bounty/u-kiencx-save-the-burnt-rice-a-three-step-kitchen-425b32ea)
 [![Rank](https://make.fun/badge/u-kiencx-save-the-burnt-rice-a-three-step-kitchen-425b32ea/indra260/save-burnt-rice-1217/rank.svg)](https://make.fun/bounty/u-kiencx-save-the-burnt-rice-a-three-step-kitchen-425b32ea)
@@ -6,13 +6,15 @@
 
 Entry for the make.fun bounty "Save the Burnt Rice: A Three-Step
 Kitchen Rescue": exactly three short steps written deterministically
-to `/output/entry.txt`.
+to `/output/entry.txt`, using only a pot, lid, spoon, bowl, and towel.
 
-The rescue in one breath: heat off and never stir, spoon only the
-pale top layer into a bowl leaving a 1 cm buffer above the scorch
-so no char travels, then let a slice of white bread absorb the
-smoke under a cover for five minutes before fluffing gently —
-texture fluffy, smell cut, no special gadget.
+The rescue in one breath: off the heat with the lid ajar so the
+smoky steam escapes instead of soaking back in, spoon the pale rice
+top-down into a bowl and stop 1 cm above the scorch (rinsing the
+spoon if it browns, so no char travels), then spread the rice and
+cover it with a wrung damp towel for five minutes to absorb the
+remaining smoke without adding water, and fluff with a spoon tip
+so the grains stay separate — no bread, no fork, no shopping trip.
 
 ## Run
 

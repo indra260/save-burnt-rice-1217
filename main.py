@@ -1,19 +1,20 @@
 """Save the burnt rice: a three-step kitchen rescue.
 
-Writes exactly three short steps to /output/entry.txt: stop the
-heat without stirring, lift only the pale top layer with a buffer
-above the scorch, then let a slice of white bread absorb the
-smoky smell under a lid. Deterministic, standard library only.
+Writes exactly three short steps to /output/entry.txt using only
+tools the brief names: vent the smoky steam, spoon the top layer
+down to a buffer above the scorch, then let a wrung damp towel
+absorb the remaining smoke before fluffing. Deterministic,
+standard library only.
 """
 import os
 
 STEPS = (
-    "1. Off the heat now; don't stir, or burnt bits rise through "
-    "the good rice.\n"
-    "2. Spoon only pale top rice into a bowl, leaving a 1 cm "
-    "buffer above the scorch.\n"
-    "3. Lay a slice of white bread on top, cover 5 minutes to "
-    "absorb the smoke, discard it, and fluff gently with a fork."
+    "1. Off heat, lid ajar 1 minute: smoky steam escapes; "
+    "never stir or scrape.\n"
+    "2. Spoon pale rice top-down into a bowl, stop 1 cm above "
+    "scorch; rinse spoon if browned.\n"
+    "3. Spread rice, cover with wrung damp towel 5 minutes to "
+    "absorb smoke, fluff with spoon tip—grains stay separate."
 )
 
 
@@ -24,6 +25,10 @@ def main():
     assert len(lines) == 3, lines
     for i, line in enumerate(lines, 1):
         assert line.startswith(f"{i}. "), line
+    # Brief names pot, lid, spoon, bowl, towel, stove only: the
+    # rescue must not depend on bread, a fork, or a shopping trip.
+    for banned in ("bread", "fork", "onion", "buy"):
+        assert banned not in STEPS.lower(), banned
     out = os.environ.get("ENTRY_OUT", "/output/entry.txt")
     os.makedirs(os.path.dirname(out), exist_ok=True)
     with open(out, "w", encoding="utf-8") as f:
